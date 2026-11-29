@@ -5,6 +5,15 @@ on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  name: Generate Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
