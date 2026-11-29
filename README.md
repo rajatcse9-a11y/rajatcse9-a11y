@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="./a_sleek_futuristic_neon_cyber_developer_ai_engin(1).png" width="100%" alt="Rajat Maurya AI ML Banner"/>
+</p>
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Rajat+Maurya;Aspiring+AI%2FML+Engineer;Machine+Learning+%7C+Deep+Learning;Building+Intelligent+AI+Applications" />
 </p>
 
