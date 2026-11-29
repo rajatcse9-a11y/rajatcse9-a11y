@@ -55,6 +55,8 @@ Currently, I'm learning, experimenting, and building AI/ML projects while streng
 
 ---
 
+--
+
 🔗 Connect With Me
 
 🌐 Portfolio: https://myidentiwithportfolio.netlify.app/
@@ -64,5 +66,13 @@ Currently, I'm learning, experimenting, and building AI/ML projects while streng
 💻 GitHub: https://github.com/rajatcse9-a11y
 
 ---
+---
+
+## 🐍 GitHub Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rajatcse9-a11y/output/main/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+</p>
+
 
 Building my journey toward becoming an AI/ML Engineer, one project at a time. 🚀
