@@ -27,19 +27,24 @@ Currently, I'm learning, experimenting, and building AI/ML projects while streng
 
 🛠️ Tech Stack
 
-Languages
-Python | C++ | SQL
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,sql" />
+</p>🤖 AI / Machine Learning
 
-Machine Learning & Deep Learning
-Scikit-learn | TensorFlow | Keras | Pandas | NumPy
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn" />
+</p>⚙️ Tools & Technologies
 
-AI & Generative AI
-LLMs | LangChain | RAG | Agentic AI
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,fastapi,vscode" />
+</p>
 
-Backend & Tools
-FastAPI | Streamlit | Docker | Git | GitHub
+📊 GitHub Stats
 
----
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rajatcse9-a11y&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajatcse9-a11y&layout=compact&theme=tokyonight&hide_border=true" width="42%" />
+</p>
 
 📌 Featured Projects
 
