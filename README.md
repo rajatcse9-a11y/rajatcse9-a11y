@@ -1,4 +1,8 @@
-Hi, I'm Rajat Maurya 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Rajat+Maurya;Aspiring+AI%2FML+Engineer;Machine+Learning+%7C+Deep+Learning;Building+Intelligent+AI+Applications" />
+</p>
+
+# 👨‍💻 Rajat Maurya | Computer Science Engineer
 
 Aspiring AI/ML Engineer | Machine Learning | Deep Learning | Generative AI
 
