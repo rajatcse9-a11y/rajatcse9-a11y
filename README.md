@@ -1,16 +1,56 @@
-## Hi there 👋
+Hi, I'm Rajat Maurya 👋
 
-<!--
-**rajatcse9-a11y/rajatcse9-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI/ML Engineer | Machine Learning | Deep Learning | Generative AI
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate about building intelligent applications using Machine Learning, Deep Learning, and Generative AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm learning, experimenting, and building AI/ML projects while strengthening my problem-solving and software engineering skills.
+
+---
+
+🚀 About Me
+
+- 🎓 Computer Science Engineering Student
+- 🤖 Focused on Machine Learning & AI Engineering
+- 🧠 Learning Deep Learning, LLMs, RAG & Agentic AI
+- 🔨 Building real-world AI/ML projects
+- 📈 Improving DSA and software development skills
+
+---
+
+🛠️ Tech Stack
+
+Languages
+Python | C++ | SQL
+
+Machine Learning & Deep Learning
+Scikit-learn | TensorFlow | Keras | Pandas | NumPy
+
+AI & Generative AI
+LLMs | LangChain | RAG | Agentic AI
+
+Backend & Tools
+FastAPI | Streamlit | Docker | Git | GitHub
+
+---
+
+📌 Featured Projects
+
+- 🐶 Cat vs Dog Classifier — Deep learning image classification using CNN and TensorFlow.
+- 🏠 House Price Prediction — Machine learning regression with FastAPI and Streamlit.
+- 💳 Credit Card Fraud Detection — Imbalanced classification using machine learning.
+- 🎬 Movie Recommendation System — Recommendation system using movie data.
+
+---
+
+🔗 Connect With Me
+
+🌐 Portfolio: https://myidentiwithportfolio.netlify.app/
+
+💼 LinkedIn: https://www.linkedin.com/in/rajat-maurya-6a6b72354/
+
+💻 GitHub: https://github.com/rajatcse9-a11y
+
+---
+
+Building my journey toward becoming an AI/ML Engineer, one project at a time. 🚀
