@@ -71,7 +71,7 @@ Currently, I'm learning, experimenting, and building AI/ML projects while streng
 ## 🐍 GitHub Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rajatcse9-a11y/output/main/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/rajatcse9-a11y/output/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
 </p>
 
 
